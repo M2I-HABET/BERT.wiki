@@ -1,0 +1,2 @@
+# Backup Emergency Recovery Transmitter (BERT)
+BERT is a standalone backup system to HABET's main onboard electronics. It is a self-contained system that attempts to keep its footprint and weight to a minimum while still providing an essential backup tool in the event the main system fails. There are many reasons why the main system might fail, from simple mistakes (not charging the battery) to cosmic rays causing an unrecoverable condition. BERT allows the team to still track the spacecraft and increases the odds we might be able to recover it.
